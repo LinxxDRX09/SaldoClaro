@@ -1,0 +1,6 @@
+{
+  "name": "SaldoClaro",
+  "description": "App móvil de finanzas personales en pesos colombianos (COP) para ingresos, gastos fijos, variables, checklist mensual y asistente de recibos.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
